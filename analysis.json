@@ -1,0 +1,5 @@
+{
+    "threshold_method": "low:mean+max(0.08, 5*std)",
+    "min_voltage_difference": 0.3,
+    "threshold_requires_high_low": false
+}

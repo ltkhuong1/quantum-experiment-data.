@@ -1,0 +1,533 @@
+{
+    "DC": {
+        "amplitude": 0,
+        "duration": 0.003,
+        "connection_label": "stage"
+    },
+    "trace": {
+        "amplitude": 0.0,
+        "duration": 0.003,
+        "connection_label": "stage"
+    },
+    "DC_trace": {
+        "inherit": "DC",
+        "duration": 0.2
+    },
+    "DC_final": {
+        "inherit": "DC",
+        "duration": 0.00025
+    },
+    "read": {
+        "duration": 0.001,
+        "amplitude": -0.0148,
+        "connection_label": "stage"
+    },
+    "read_initialize": {
+        "inherit": "read",
+        "duration": 0.001
+    },
+    "read_long": {
+        "inherit": "read",
+        "duration": 0.004
+    },
+    "transition_read": {
+        "inherit": "read",
+        "duration": 3e-05,
+        "amplitude": -0.01
+    },
+    "initialize_down": {
+        "inherit": "read",
+        "duration": 0.03
+    },
+    "final": {
+        "inherit": "read",
+        "duration": 0.00025
+    },
+    "empty": {
+        "amplitude": -0.045,
+        "duration": 0.0005,
+        "connection_label": "stage"
+    },
+    "plunge": {
+        "amplitude": 0.015,
+        "duration": 0.0005,
+        "connection_label": "stage"
+    },
+    "AC": {
+        "amplitude": 0.005,
+        "duration": 0.025,
+        "frequency": 1000,
+        "connection_label": "PL"
+    },
+    "ESR": {
+        "duration": 2e-06,
+        "power": 15,
+        "frequency": 27531475000.0,
+        "connection_label": "ESR"
+    },
+    "ESR_pi_UdD": {
+        "inherit": "ESR",
+        "duration": 4.5e-07,
+        "frequency": "config:properties.ESR.UdD"
+    },
+    "ESR_pi_UdD_low": {
+        "inherit": "ESR",
+        "duration": 2.88443e-07,
+        "frequency": "config:properties.ESR.UdD_low"
+    },
+    "ESR_pi_UdD_high": {
+        "inherit": "ESR",
+        "duration": 4.5e-07,
+        "frequency": "config:properties.ESR.UdD_high"
+    },
+    "ESR_piHalf_UdD": {
+        "inherit": "ESR",
+        "duration": 3.2775e-07,
+        "frequency": "config:properties.ESR.UdD"
+    },
+    "ESR_pi_DdU": {
+        "inherit": "ESR",
+        "duration": 9.74725e-07,
+        "frequency": "config:properties.ESR.DdU"
+    },
+    "adiabatic_ESR": {
+        "inherit": "ESR",
+        "duration": 3.6e-05,
+        "frequency_deviation": 3000000.0
+    },
+    "adiabatic_ESR_DD_brother": {
+        "inherit": "adiabatic_ESR",
+        "frequency": "config:properties.ESR.DD_brother"
+    },
+    "adiabatic_ESR_UdD": {
+        "inherit": "adiabatic_ESR",
+        "frequency": "config:properties.ESR.UdD"
+    },
+    "adiabatic_ESR_UDd": {
+        "inherit": "adiabatic_ESR",
+        "frequency": "config:properties.ESR.UDd"
+    },
+    "adiabatic_ESR_UDd_saturated": {
+        "inherit": "adiabatic_ESR",
+        "frequency": "config:properties.ESR.UDd_saturated"
+    },
+    "adiabatic_ESR_DD": {
+        "inherit": "adiabatic_ESR",
+        "frequency": "config:properties.ESR.DD"
+    },
+    "adiabatic_ESR_UuD": {
+        "inherit": "adiabatic_ESR",
+        "frequency": "config:properties.ESR.UuD"
+    },
+    "adiabatic_ESR_UDu": {
+        "inherit": "adiabatic_ESR",
+        "frequency": "config:properties.ESR.UDu"
+    },
+    "adiabatic_ESR_DD_sister": {
+        "inherit": "adiabatic_ESR",
+        "frequency": "config:properties.ESR.DD_sister"
+    },
+    "adiabatic_ESR_UU_brother": {
+        "inherit": "adiabatic_ESR",
+        "frequency": "config:properties.ESR.UU_brother"
+    },
+    "adiabatic_ESR_DdU": {
+        "inherit": "adiabatic_ESR",
+        "frequency": "config:properties.ESR.DdU"
+    },
+    "adiabatic_ESR_DUd": {
+        "inherit": "adiabatic_ESR",
+        "frequency": "config:properties.ESR.DUd"
+    },
+    "adiabatic_ESR_DUd_saturated": {
+        "inherit": "adiabatic_ESR",
+        "frequency": "config:properties.ESR.DUd_saturated"
+    },
+    "adiabatic_ESR_UU": {
+        "inherit": "adiabatic_ESR",
+        "frequency": "config:properties.ESR.UU"
+    },
+    "adiabatic_ESR_DuU": {
+        "inherit": "adiabatic_ESR",
+        "frequency": "config:properties.ESR.DuU"
+    },
+    "adiabatic_ESR_DUu": {
+        "inherit": "adiabatic_ESR",
+        "frequency": 27482392348
+    },
+    "adiabatic_ESR_UU_sister": {
+        "inherit": "adiabatic_ESR",
+        "frequency": "config:properties.ESR.UU_sister"
+    },
+    "adiabatic_ESR_narrow": {
+        "inherit": "adiabatic_ESR",
+        "duration": 6e-05,
+        "frequency_deviation": 1000000.0
+    },
+    "adiabatic_ESR_DdU_low": {
+        "inherit": "adiabatic_ESR_narrow",
+        "frequency": "config:properties.ESR.DdU_low"
+    },
+    "adiabatic_ESR_DdU_high": {
+        "inherit": "adiabatic_ESR_narrow",
+        "frequency": "config:properties.ESR.DdU_high"
+    },
+    "adiabatic_ESR_DuU_low": {
+        "inherit": "adiabatic_ESR_narrow",
+        "frequency": "config:properties.ESR.DuU_low"
+    },
+    "adiabatic_ESR_DuU_high": {
+        "inherit": "adiabatic_ESR_narrow",
+        "frequency": "config:properties.ESR.DuU_high"
+    },
+    "adiabatic_ESR_UdD_low": {
+        "inherit": "adiabatic_ESR_narrow",
+        "frequency": "config:properties.ESR.UdD_low"
+    },
+    "adiabatic_ESR_UdD_high": {
+        "inherit": "adiabatic_ESR_narrow",
+        "frequency": "config:properties.ESR.UdD_high"
+    },
+    "adiabatic_ESR_UuD_low": {
+        "inherit": "adiabatic_ESR_narrow",
+        "frequency": "config:properties.ESR.UuD_low"
+    },
+    "adiabatic_ESR_UuD_high": {
+        "inherit": "adiabatic_ESR_narrow",
+        "frequency": "config:properties.ESR.UuD_high"
+    },
+    "adiabatic_ESR_wide": {
+        "inherit": "adiabatic_ESR",
+        "duration": 7e-05,
+        "frequency_deviation": 9000000.0
+    },
+    "adiabatic_ESR_wide_D": {
+        "inherit": "adiabatic_ESR_wide",
+        "frequency": "config:properties.ESR.DD"
+    },
+    "adiabatic_ESR_wide_U": {
+        "inherit": "adiabatic_ESR_wide",
+        "frequency": "config:properties.ESR.UU"
+    },
+    "NMR": {
+        "duration": 6e-05,
+        "amplitude": 1,
+        "frequency": 10000000.0,
+        "phase": 0,
+        "connection_label": "NMR"
+    },
+    "NMR_neutral_target": {
+        "inherit": "NMR",
+        "frequency": 74122137.77960512,
+        "duration": 4.5783783783783785e-05
+    },
+    "NMR_neutral_control": {
+        "inherit": "NMR",
+        "frequency": 74214701.10010038,
+        "duration": 5.655255255255255e-05
+    },
+    "NMR_neutral_control_up": {
+        "inherit": "NMR",
+        "frequency": "config:properties.NMR.neutral_control_up",
+        "duration": 0.000155
+    },
+    "NMR_ionised_target": {
+        "inherit": "NMR",
+        "frequency": "config:properties.NMR.ionised_target",
+        "duration": 0.0001308
+    },
+    "NMR_ionised_control": {
+        "inherit": "NMR",
+        "frequency": "config:properties.NMR.ionised_control",
+        "duration": 5.30204081632654e-05
+    },
+    "ESR_pi_DD": {
+        "inherit": "ESR",
+        "duration": 4.26410119763461e-07,
+        "frequency": "config:properties.ESR.DD"
+    },
+    "ESR_piHalf_DD": {
+        "inherit": "ESR",
+        "duration": 3.138355e-07,
+        "frequency": "config:properties.ESR.DD"
+    },
+    "ESR_pi_UuD": {
+        "inherit": "ESR",
+        "duration": 4.5e-07,
+        "frequency": "config:properties.ESR.UuD"
+    },
+    "ESR_pi_UuD_low": {
+        "inherit": "ESR",
+        "duration": 4.5556e-07,
+        "frequency": "config:properties.ESR.UuD_low"
+    },
+    "ESR_pi_UuD_high": {
+        "inherit": "ESR",
+        "duration": 4.5e-07,
+        "frequency": "config:properties.ESR.UuD_high"
+    },
+    "ESR_pi_UU": {
+        "inherit": "ESR",
+        "duration": 1.28468626e-06,
+        "frequency": "config:properties.ESR.UU"
+    },
+    "ESR_pi_DuU": {
+        "inherit": "ESR",
+        "duration": 1.3232898e-06,
+        "frequency": "config:properties.ESR.DuU"
+    },
+    "ESR_pi_DUd": {
+        "inherit": "ESR",
+        "duration": 8.202506440003196e-07,
+        "frequency": "config:properties.ESR.DUd"
+    },
+    "ESR_piHalf_DUd": {
+        "inherit": "ESR",
+        "duration": 4.101253220001598e-07,
+        "frequency": "config:properties.ESR.DUd"
+    },
+    "ESR_pi_DUu": {
+        "inherit": "ESR",
+        "duration": 6.659302322881472e-07,
+        "frequency": "config:properties.ESR.DUu"
+    },
+    "ESR_pi_DUu_saturated": {
+        "inherit": "ESR_pi_DUu",
+        "duration": 5.979648655998821e-07,
+        "frequency": "config:properties.ESR.DUu_saturated"
+    },
+    "ESR_piHalf_UDd": {
+        "inherit": "ESR",
+        "duration": 5.4496e-07,
+        "frequency": "config:properties.ESR.UDd"
+    },
+    "ESR_pi_UDd": {
+        "inherit": "ESR",
+        "duration": 1.0342e-06,
+        "frequency": "config:properties.ESR.UDd"
+    },
+    "ESR_pi_UDu": {
+        "inherit": "ESR",
+        "duration": 1.0342e-06,
+        "frequency": "config:properties.ESR.UDd"
+    },
+    "ESR_piHalf_DdU": {
+        "inherit": "ESR",
+        "duration": 5.0884575e-07,
+        "frequency": "config:properties.ESR.DdU"
+    },
+    "NMR_neutral_target_down": {
+        "inherit": "NMR_neutral_target"
+    },
+    "NMR_neutral_control_down": {
+        "inherit": "NMR_neutral_control"
+    },
+    "ESR_piHalf_DUu": {
+        "inherit": "ESR",
+        "duration": 3.329651161440736e-07,
+        "frequency": "config:properties.ESR.DUu"
+    },
+    "ESR_piHalf_DuU": {
+        "inherit": "ESR",
+        "duration": 6.913e-07,
+        "frequency": "config:properties.ESR.DuU"
+    },
+    "NMR_neutral_silicon29": {
+        "inherit": "NMR",
+        "frequency": "config:properties.NMR.neutral_silicon29",
+        "duration": 0.00023
+    },
+    "NMR_ionised_silicon29": {
+        "inherit": "NMR",
+        "frequency": "config:properties.NMR.ionised_silicon29",
+        "duration": 0.00023
+    },
+    "ESR_pi_DdU_low": {
+        "inherit": "ESR",
+        "duration": 1.049086652413035e-06,
+        "frequency": "config:properties.ESR.DdU_low"
+    },
+    "ESR_pi_DdU_low_saturated": {
+        "inherit": "ESR_pi_DdU_low",
+        "frequency": "config:properties.ESR.DdU_low_saturated"
+    },
+    "ESR_pi_DdU_high": {
+        "inherit": "ESR",
+        "duration": 1.091091091091091e-06,
+        "frequency": "config:properties.ESR.DdU_high"
+    },
+    "ESR_piHalf_DdU_low": {
+        "inherit": "ESR",
+        "duration": 5.245433262065175e-07,
+        "frequency": "config:properties.ESR.DdU_low"
+    },
+    "ESR_piHalf_DdU_high": {
+        "inherit": "ESR",
+        "duration": 5.455455455455455e-07,
+        "frequency": "config:properties.ESR.DdU_high"
+    },
+    "ESR_pi_DuU_low": {
+        "inherit": "ESR",
+        "duration": 1.3238724455876205e-06,
+        "frequency": "config:properties.ESR.DuU_low"
+    },
+    "ESR_pi_DuU_low_saturated": {
+        "inherit": "ESR_pi_DuU_low",
+        "frequency": "config:properties.ESR.DuU_low_saturated"
+    },
+    "ESR_piHalf_DuU_low": {
+        "inherit": "ESR",
+        "duration": 6.619362227938102e-07,
+        "frequency": "config:properties.ESR.DuU_low"
+    },
+    "ESR_piHalf_DuU_high": {
+        "inherit": "ESR",
+        "duration": 6.986986986986986e-07,
+        "frequency": "config:properties.ESR.DuU_high"
+    },
+    "ESR_pi_DuU_high": {
+        "inherit": "ESR",
+        "duration": 1.3973973973973973e-06,
+        "frequency": "config:properties.ESR.DuU_high"
+    },
+    "ESR_piQuart_DUd": {
+        "inherit": "ESR",
+        "duration": 2.67257475e-07,
+        "frequency": "config:properties.ESR.DUd"
+    },
+    "ESR_piQuart_DdU": {
+        "inherit": "ESR",
+        "duration": 8.35e-07,
+        "frequency": "config:properties.ESR.DdU"
+    },
+    "ESR_piQuart_DUu": {
+        "inherit": "ESR",
+        "duration": 2.43844575e-07,
+        "frequency": "config:properties.ESR.DUu"
+    },
+    "ESR_piQuart_DuU": {
+        "inherit": "ESR",
+        "duration": 1.25e-06,
+        "frequency": "config:properties.ESR.DuU"
+    },
+    "ESR_piQuart_DdU_low": {
+        "inherit": "ESR",
+        "duration": 4.893e-07,
+        "frequency": "config:properties.ESR.DdU_low"
+    },
+    "ESR_piQuart_DuU_low": {
+        "inherit": "ESR",
+        "duration": 6.25e-07,
+        "frequency": "config:properties.ESR.DuU_low"
+    },
+    "ESR_pi_DU_ionised": {
+        "inherit": "ESR",
+        "duration": 6.19592e-07,
+        "frequency": "config:properties.ESR.DU_ionised"
+    },
+    "ESR_piHalf_DU_ionised": {
+        "inherit": "ESR",
+        "duration": 3.093932652e-07,
+        "frequency": "config:properties.ESR.DU_ionised"
+    },
+    "NMR_neutral_silicon29_electron_up": {
+        "inherit": "NMR",
+        "frequency": "config:properties.NMR.neutral_silicon29_electron_up",
+        "duration": 0.00023
+    },
+    "ESR_piHalf_DUd_GST": {
+        "inherit": "ESR",
+        "duration": 3.8288288288288285e-07,
+        "power": 10.201,
+        "frequency": "config:properties.ESR.DUd"
+    },
+    "ESR_piHalf_DUu_GST": {
+        "inherit": "ESR",
+        "duration": 3.018018018018018e-07,
+        "power": 8.258,
+        "frequency": "config:properties.ESR.DUu"
+    },
+    "ESR_piHalf_DdU_low_GST": {
+        "inherit": "ESR",
+        "duration": 4.98998998998999e-07,
+        "power": 13.54,
+        "frequency": "config:properties.ESR.DdU_low"
+    },
+    "ESR_piHalf_DuU_low_GST": {
+        "inherit": "ESR",
+        "duration": 5e-07,
+        "power": 15,
+        "frequency": "config:properties.ESR.DuU_low"
+    },
+    "ESR_pi_DUd_saturated": {
+        "inherit": "ESR",
+        "duration": 8.410422e-07,
+        "frequency": "config:properties.ESR.DUd_saturated"
+    },
+    "ESR_2pi_DdU_low": {
+        "inherit": "ESR",
+        "duration": 2.04183673469388e-06,
+        "frequency": "config:properties.ESR.DdU_low"
+    },
+    "NMR_pihalf_neutral_target": {
+        "inherit": "NMR",
+        "frequency": "config:properties.NMR.neutral_target",
+        "duration": 2.2891891891891892e-05
+    },
+    "NMR_pihalf_neutral_control": {
+        "inherit": "NMR",
+        "frequency": "config:properties.NMR.neutral_control",
+        "duration": 2.8276276276276276e-05
+    },
+    "ESR_2pi_DdU_low_saturated": {
+        "inherit": "ESR",
+        "duration": 2.04183673469388e-06,
+        "frequency": "config:properties.ESR.DdU_low_saturated"
+    },
+    "ESR_2pi_DUd_saturated": {
+        "inherit": "ESR",
+        "duration": 2.04183673469388e-06,
+        "frequency": "config:properties.ESR.DUd_saturated"
+    },
+    "ESR_in_between_DUd_DD": {
+        "inherit": "ESR",
+        "duration": 2.04183673469388e-06,
+        "frequency": 27471811368
+    },
+    "ESR_piHalf_DUu_saturated": {
+        "inherit": "ESR",
+        "duration": 3.144959516305136e-07,
+        "frequency": "config:properties.ESR.DUu_saturated"
+    },
+    "ESR_piHalf_DdU_low_saturated": {
+        "inherit": "ESR",
+        "duration": 4.84144397030802e-07,
+        "frequency": "config:properties.ESR.DdU_low_saturated"
+    },
+    "ESR_piHalf_DuU_low_saturated": {
+        "inherit": "ESR",
+        "duration": 5.826942796762331e-07,
+        "frequency": "config:properties.ESR.DuU_low_saturated"
+    },
+    "ESR_piHalf_DUd_saturated": {
+        "inherit": "ESR",
+        "duration": 3.9514049939847795e-07,
+        "frequency": "config:properties.ESR.DUd_saturated"
+    },
+    "ESR_pi_DdU_high_saturated": {
+        "inherit": "ESR_pi_DdU_high",
+        "frequency": "config:properties.ESR.DdU_high_saturated"
+    },
+    "adiabatic_ESR_DdU_saturated": {
+        "inherit": "adiabatic_ESR",
+        "frequency": "config:properties.ESR.DdU_low_saturated"
+    },
+    "adiabatic_ESR_DuU_saturated": {
+        "inherit": "adiabatic_ESR",
+        "frequency": "config:properties.ESR.DuU_low_saturated"
+    },
+    "adiabatic_ESR_DUu_saturated": {
+        "inherit": "adiabatic_ESR",
+        "frequency": "config:properties.ESR.DUu_saturated"
+    }
+}
